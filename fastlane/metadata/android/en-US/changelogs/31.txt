@@ -1,0 +1,2 @@
+Try Joyride on Android 12. Support is experimental, with limited text editing and keyboard shortcuts.
+On Android 13 and later, Joyride can type directly into more rich-text editors, including Samsung Notes.
